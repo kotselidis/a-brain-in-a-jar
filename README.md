@@ -4,6 +4,15 @@ Every neuron in the brain of a fruit fly, 138,639 of them with 15 million connec
 
 ![The brain while the fly tastes sugar](media/sugar.jpg)
 
+| | |
+|---|---|
+| ![Sugar and something bitter: the mouth stays in](media/bitter.jpg) | ![Touched antennae: the signal reaches the cleaning neurons](media/antennae.jpg) |
+| Sugar and something bitter: it refuses | Touch the antennae: it wants to clean them |
+
+Drag to turn the brain, and scroll to come closer. Every line is a branch of a real neuron.
+
+![Close to the neurons that taste](media/close.jpg)
+
 ## Run it
 
 You need a Mac with Apple silicon. With [JBang](https://www.jbang.dev), without cloning anything:
@@ -12,7 +21,7 @@ You need a Mac with Apple silicon. With [JBang](https://www.jbang.dev), without 
 jbang brain@kotselidis/a-brain-in-a-jar
 ```
 
-Then open http://localhost:8130. The first start downloads the brain, 167 MB, into `~/.cache/brain-in-a-jar`. JBang fetches JDK 25 if you do not have it, and TornadoVM comes from Maven Central.
+When it is ready, the terminal says so: open http://localhost:8130. The first start downloads the brain, 167 MB, into `~/.cache/brain-in-a-jar`. JBang fetches JDK 25 if you do not have it, and TornadoVM comes from Maven Central.
 
 Or from a clone, with [SDKMAN](https://sdkman.io) for Java and JBang:
 

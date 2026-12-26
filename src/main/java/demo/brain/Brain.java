@@ -46,6 +46,8 @@ public class Brain {
     record Frame(byte[] picture, State state) {
     }
 
+    @ConfigProperty(name = "quarkus.http.port")
+    int port;
     @ConfigProperty(name = "brain.data")
     String folder;
 
@@ -88,6 +90,7 @@ public class Brain {
                 afresh();
                 ready = true;
                 LOG.infof("Ready in %.1f s: %,d neurons, %,d connections, %,d lines", (System.nanoTime() - begin) / 1e9, wiring.neurons(), wiring.connections(), shapes.points());
+                System.out.printf("%nOpen http://localhost:%d in your browser%n%n", port);
             } catch (Throwable t) {
                 problem = String.valueOf(t.getMessage());
                 LOG.error("The brain did not start", t);
