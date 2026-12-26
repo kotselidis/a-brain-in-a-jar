@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Brain in a JAR</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="brain" width="1600" height="896" aria-label="The brain of a fruit fly. Drag to turn it, scroll to come closer."></canvas>
+<section id="panel" aria-label="What the fly feels">
+  <svg id="fly" viewBox="0 0 220 210" role="img" aria-label="The head of the fly">
+    <g id="mouthpart"><path d="M98 138 L104 176 Q110 182 116 176 L122 138 Z"/><ellipse cx="110" cy="180" rx="13" ry="7"/></g>
+    <ellipse class="head" cx="110" cy="96" rx="62" ry="54"/>
+    <ellipse class="eye" cx="54" cy="88" rx="27" ry="40"/><ellipse class="eye" cx="166" cy="88" rx="27" ry="40"/>
+    <g class="antenna"><path d="M100 84 q-6 14 -2 24"/><path d="M120 84 q6 14 2 24"/><path class="thin" d="M97 98 l-20 10 M123 98 l20 10"/></g>
+    <g id="leg"><path d="M14 206 L44 160 L88 122"/></g>
+  </svg>
+  <div class="controls">
+    <p id="said" role="status">Waking the brain</p>
+    <div class="senses" role="group" aria-label="Touch the fly">
+      <button data-sense="0" aria-pressed="false">Sugar</button>
+      <button data-sense="1" aria-pressed="false">Bitter</button>
+      <button data-sense="2" aria-pressed="false">Water</button>
+      <button data-sense="3" aria-pressed="false">Touch the antennae</button>
+    </div>
+    <label for="pace">Speed <input id="pace" type="range" min="0" max="100" value="58"> <output id="slow"></output></label>
+    <button id="afresh" class="quiet">Start over</button>
+  </div>
+</section>
+<dl id="facts">
+  <div><dt>Life so far</dt><dd id="life">0 ms</dd></div>
+  <div><dt>Neurons firing</dt><dd id="firing">0</dd></div>
+  <div><dt>Mouth neuron</dt><dd id="mouth">0 a second</dd></div>
+  <div><dt>Cleaning neurons</dt><dd id="cleaning">0 a second</dd></div>
+</dl>
+<ul id="legend"><li class="felt">feels</li><li class="excites">excites</li><li class="calms">calms</li><li class="acts">moves the body</li></ul>
+<p id="count"></p>
+<script type="module" src="app.js"></script>
+</body>
+</html>

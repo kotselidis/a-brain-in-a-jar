@@ -1,0 +1,10 @@
+{
+  "catalogs": {},
+  "aliases": {
+    "brain": {
+      "script-ref": "BrainInAJar.java",
+      "description": "Every neuron of a fruit fly, live on the GPU: give it sugar and watch the signal travel. Quarkus, TornadoVM"
+    }
+  },
+  "templates": {}
+}
