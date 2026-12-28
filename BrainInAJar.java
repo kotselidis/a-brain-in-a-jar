@@ -14,6 +14,8 @@
 //SOURCES src/main/java/demo/brain/Data.java
 //SOURCES src/main/java/demo/brain/Door.java
 //SOURCES src/main/java/demo/brain/Eye.java
+//SOURCES src/main/java/demo/brain/HereSocket.java
+//SOURCES src/main/java/demo/brain/Leave.java
 //SOURCES src/main/java/demo/brain/Main.java
 //SOURCES src/main/java/demo/brain/Shapes.java
 //SOURCES src/main/java/demo/brain/Wiring.java
@@ -23,4 +25,4 @@
 //FILES neurons.properties=src/main/resources/neurons.properties
 //FILES application.properties=src/main/resources/application.properties
 //COMPILE_OPTIONS -parameters
-//RUNTIME_OPTIONS --enable-native-access=ALL-UNNAMED -XX:MaxDirectMemorySize=8g
+//RUNTIME_OPTIONS --enable-native-access=ALL-UNNAMED -XX:MaxDirectMemorySize=8g --add-opens java.base/java.lang=ALL-UNNAMED

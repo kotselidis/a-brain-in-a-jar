@@ -49,15 +49,12 @@ public class BrainSocket {
     void look(String text, WebSocketConnection from) throws Exception {
         var look = json.readValue(text, Brain.Look.class);
         var frame = brain.ready() ? brain.frame(look) : null;
-        from.sendTextAndAwait(json.writeValueAsString(new News(brain.ready(), brain.neurons(), brain.connections(), brain.doing(), brain.problem(), frame == null ? null : frame.state())));
-        if (frame != null) {
-            show(from, Buffer.buffer(frame.picture()));
-        }
-    }
-
-    private static void show(WebSocketConnection to, Buffer picture) {
+        var news = json.writeValueAsString(new News(brain.ready(), brain.neurons(), brain.connections(), brain.doing(), brain.problem(), frame == null ? null : frame.state()));
         try {
-            to.sendBinaryAndAwait(picture);
+            from.sendTextAndAwait(news);
+            if (frame != null) {
+                from.sendBinaryAndAwait(Buffer.buffer(frame.picture()));
+            }
         } catch (RuntimeException e) { // the page left just now
         }
     }

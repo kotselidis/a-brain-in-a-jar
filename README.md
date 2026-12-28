@@ -23,6 +23,8 @@ jbang brain@kotselidis/a-brain-in-a-jar
 
 When it is ready, the terminal says so: open http://localhost:8130. The first start downloads the brain, 167 MB, into `~/.cache/brain-in-a-jar`. JBang fetches JDK 25 if you do not have it, and TornadoVM comes from Maven Central.
 
+To end it, close the page: a few seconds later the server stops too. Ctrl+C in the terminal works as well, and `KEEP=true` keeps the server running without a page.
+
 Or from a clone, with [SDKMAN](https://sdkman.io) for Java and JBang:
 
 ```bash
